@@ -1,0 +1,79 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Daily Tracker - Aktivitas Harian</title>
+  <link rel="stylesheet" href="styles.css">
+  <link rel="manifest" href="manifest.json">
+  <meta name="theme-color" content="#0b5dd7">
+</head>
+<body>
+  <main class="container">
+    <header>
+      <h1>Tracker Aktivitas Harian</h1>
+      <button id="installBtn" class="install-btn" hidden>Pasang Aplikasi</button>
+    </header>
+
+    <section class="card form-card">
+      <div class="template-section">
+        <label>Pilih dari Aktivitas Tersimpan (opsional)</label>
+        <div class="template-row">
+          <select id="templateSelect" class="template-select">
+            <option value="">-- Ketik Manual atau Pilih Template --</option>
+          </select>
+          <button type="button" id="useTemplateBtn" class="secondary">Gunakan</button>
+        </div>
+      </div>
+      <form id="activityForm">
+        <div class="row">
+          <label>Judul</label>
+          <input type="text" id="title" placeholder="Contoh: Belajar JS" required>
+        </div>
+        <div class="row">
+          <label>Waktu (Tanggal & Jam)</label>
+          <input type="datetime-local" id="when" required>
+        </div>
+        <div class="row">
+          <label>Catatan (opsional)</label>
+          <input type="text" id="note" placeholder="Detail singkat">
+        </div>
+        <div class="row actions">
+          <button type="submit" id="addBtn">Tambah Aktivitas</button>
+          <button type="button" id="saveTemplateBtn" class="accent">Simpan Sbg Template</button>
+          <button type="button" id="clearBtn" class="secondary">Hapus Semua</button>
+        </div>
+      </form>
+    </section>
+
+    <section class="card template-card">
+      <h2>Aktivitas Tersimpan</h2>
+      <ul id="templateList" class="templates"></ul>
+    </section>
+
+    <section class="card list-card">
+      <h2>Riwayat Aktivitas</h2>
+      <ul id="activitiesList" class="activities"></ul>
+    </section>
+  </main>
+
+  <template id="itemTpl">
+    <li class="activity-item">
+      <div class="left">
+        <div class="title"></div>
+        <div class="when"></div>
+        <div class="note"></div>
+      </div>
+      <div class="right">
+        <div class="duration"></div>
+        <div class="controls">
+          <button class="edit">Edit</button>
+          <button class="delete">Hapus</button>
+        </div>
+      </div>
+    </li>
+  </template>
+
+  <script src="app.js"></script>
+</body>
+</html>

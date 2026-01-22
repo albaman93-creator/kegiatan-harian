@@ -1,0 +1,35 @@
+:root{--bg:#f4f7fb;--card:#ffffff;--accent:#0b5dd7;--muted:#6b7280}
+*{box-sizing:border-box}
+html,body,#root{height:100%}
+body{font-family:system-ui,-apple-system,Segoe UI,Roboto,"Helvetica Neue",Arial;background:var(--bg);margin:0;color:#111}
+.container{max-width:760px;margin:18px auto;padding:16px}
+header{display:flex;align-items:center;justify-content:space-between;margin-bottom:12px}
+h1{font-size:1.2rem;margin:0}
+.card{background:var(--card);border-radius:12px;padding:12px;box-shadow:0 1px 3px rgba(2,6,23,0.06);margin-bottom:12px}
+.form-card .row{display:flex;flex-direction:column;margin-bottom:8px}
+.form-card label{font-size:0.8rem;color:var(--muted);margin-bottom:4px}
+input[type="text"],input[type="datetime-local"]{padding:8px;border:1px solid #e6e9ef;border-radius:8px}
+.actions{display:flex;gap:8px}
+button{background:var(--accent);color:#fff;border:0;padding:8px 12px;border-radius:8px;cursor:pointer}
+button.secondary{background:#e5e7eb;color:#111}
+.activities{list-style:none;padding:0;margin:0}
+.activity-item{display:flex;justify-content:space-between;gap:10px;padding:10px;border-bottom:1px solid #f1f3f5}
+.activity-item .title{font-weight:600}
+.activity-item .when{font-size:0.85rem;color:var(--muted)}
+.activity-item .note{font-size:0.85rem;color:var(--muted)}
+.controls{display:flex;gap:6px;margin-top:6px}
+.controls button{padding:6px 8px;border-radius:6px;font-size:0.85rem}
+.controls .edit{background:#f59e0b}
+.controls .delete{background:#ef4444}
+.duration{font-weight:600;color:#0b5dd7}
+.template-section{margin-bottom:12px;padding-bottom:12px;border-bottom:1px solid #f1f3f5}
+.template-row{display:flex;gap:8px;align-items:center}
+.template-select{flex:1;padding:8px;border:1px solid #e6e9ef;border-radius:8px}
+.templates{list-style:none;padding:0;margin:0}
+.template-item{display:flex;justify-content:space-between;align-items:center;padding:10px;border-bottom:1px solid #f1f3f5}
+.template-item .name{font-weight:500}
+.template-item .actions button{padding:4px 8px;font-size:0.75rem}
+.template-item .delete{background:#ef4444}
+.accent{background:#059669}
+
+@media (max-width:420px){.container{padding:10px};.template-row{flex-direction:column}.template-select{width:100%}}
